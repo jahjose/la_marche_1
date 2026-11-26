@@ -1,4 +1,56 @@
 {
- "rapports": [],
+ "rapports": [
+  {
+   "session": 1,
+   "date": "2026-11-26",
+   "case": "L9",
+   "titre": "La Mine de Fendargent",
+   "participants": [],
+   "trajet": [
+    "J10",
+    "K9",
+    "L9"
+   ],
+   "resume": "Sur la foi de la rumeur rapportée par Tobin Merle, cinq membres de la guilde ont quitté le Camp vers le nord-est. Passé la plaine de K9, ils ont trouvé l'entrée de la mine au flanc des collines de L9, sous ses vieux étais. Une bande de kobolds y avait fait son repaire et a défendu chaque galerie, de l'entrée jusqu'à la grande salle d'extraction. C'est là qu'est tombé leur chef, un kobold ailé coiffé d'une couronne de pacotille. Une araignée géante qui nichait dans les hauteurs de la mine a été tuée à son tour. Au fond des galeries, l'expédition a trouvé un vieux carnet abandonné, qui parle d'un nid d'araignée ; il est désormais entre les mains de l'intendant. Personne n'est revenu blessé. On note qu'un moineau spectral accompagne désormais le barde de l'expédition.",
+   "decouvertes": [
+    "Une plaine dégagée entre le Camp et les collines (K9)",
+    "Un vieux carnet abandonné au fond de la mine, qui parle d'un nid d'araignée (remis à l'intendant)"
+   ],
+   "butin": [
+    "22 po (18 po et 40 pa), versées au trésor",
+    "La couronne du chef kobold (pacotille, environ 5 po), au coffre",
+    "3 sacs de minerai d'argent, non vendus, au coffre",
+    "Carquois d'Ehlonna, au coffre",
+    "Potion de soins, au coffre"
+   ],
+   "or": 22,
+   "creatures": [
+    {
+     "nom": "Kobolds",
+     "en": "Kobold Warrior",
+     "nb": 1,
+     "issue": "Tués"
+    },
+    {
+     "nom": "Kobolds ailés",
+     "en": "Winged Kobold",
+     "nb": 1,
+     "issue": "Tués"
+    },
+    {
+     "nom": "Chef kobold couronné",
+     "en": "Winged Kobold",
+     "nb": 1,
+     "issue": "Tué"
+    },
+    {
+     "nom": "Araignée géante",
+     "en": "Giant Spider",
+     "nb": 1,
+     "issue": "Tuée"
+    }
+   ]
+  }
+ ],
  "missions": []
 }

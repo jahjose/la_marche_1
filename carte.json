@@ -1,18 +1,34 @@
 {
  "maj": {
-  "session": 0,
-  "date": "2026-10-26"
+  "session": 1,
+  "date": "2026-11-26"
  },
  "camp": "J10",
  "connues": {
-  "J10": "plaine"
+  "J10": "plaine",
+  "K9": "plaine",
+  "L9": "collines"
  },
  "revelees": {
   "0": [
    "J10"
+  ],
+  "1": [
+   "K9",
+   "L9"
   ]
  },
- "lieux": [],
+ "lieux": [
+  {
+   "case": "L9",
+   "statut": "vidé",
+   "nom": "Mine de Fendargent",
+   "type": "Mine",
+   "icone": "mine",
+   "description": "Une mine d'argent d'Elmaren creusée dans les collines, étayée de vieux bois, aux galeries en partie noyées. Une bande de kobolds en avait fait son repaire, et une araignée géante nichait dans les hauteurs. Nettoyée par la guilde.",
+   "decouvert": 1
+  }
+ ],
  "rumeurs": [
   {
    "num": 2,
@@ -29,7 +45,10 @@
    "case": "L9",
    "date": "2026-10-26",
    "source": "Tobin Merle",
-   "exploree": null,
+   "exploree": {
+    "session": 1,
+    "date": "2026-11-26"
+   },
    "texte": "À moins d'une journée de marche du Camp, Tobin a trouvé l'entrée d'une ancienne mine, étayée de vieux bois qui tient encore. Il n'est pas entré. De l'intérieur montent un bruit d'eau, un air froid, et autre chose : un frottement léger, qui s'arrête quand on se tait."
   }
  ]

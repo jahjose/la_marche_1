@@ -1,10 +1,48 @@
 {
- "coffre": [],
+ "coffre": [
+  {
+   "nom": "Carquois d'Ehlonna",
+   "rarete": "Peu courant",
+   "session": 1,
+   "rapporte": "l'expédition",
+   "attribue": null,
+   "note": "Trouvé dans la Mine de Fendargent"
+  },
+  {
+   "nom": "Potion de soins",
+   "rarete": "Courant",
+   "session": 1,
+   "rapporte": "l'expédition",
+   "attribue": null,
+   "note": "Trouvée dans la Mine de Fendargent"
+  },
+  {
+   "nom": "Couronne du chef kobold",
+   "rarete": null,
+   "session": 1,
+   "rapporte": "l'expédition",
+   "attribue": null,
+   "note": "Pacotille d'argent, environ 5 po"
+  },
+  {
+   "nom": "Minerai d'argent (3 sacs)",
+   "rarete": null,
+   "session": 1,
+   "rapporte": "l'expédition",
+   "attribue": null,
+   "note": "Non vendu"
+  }
+ ],
  "mouvements": [
   {
    "session": 0,
    "libelle": "Ouverture du trésor de la guilde",
    "montant": 0
+  },
+  {
+   "session": 1,
+   "libelle": "Or rapporté de la Mine de Fendargent (18 po et 40 pa)",
+   "montant": 22
   }
  ]
 }
