@@ -5,7 +5,16 @@
    "date": "2026-11-26",
    "case": "L9",
    "titre": "La Mine de Fendargent",
-   "participants": [],
+   "participants": [
+    [
+     "Flint",
+     2
+    ],
+    [
+     "Jean Gérard",
+     2
+    ]
+   ],
    "trajet": [
     "J10",
     "K9",
@@ -48,6 +57,65 @@
      "en": "Giant Spider",
      "nb": 1,
      "issue": "Tuée"
+    }
+   ]
+  },
+  {
+   "session": 2,
+   "date": "2026-12-02",
+   "case": "I10",
+   "titre": "Le tapage du corps de ferme",
+   "participants": [
+    [
+     "Flint",
+     3
+    ],
+    [
+     "Jean Gérard",
+     3
+    ],
+    [
+     "Vlala",
+     2
+    ],
+    [
+     "Mernardo",
+     2
+    ]
+   ],
+   "trajet": [
+    "J10",
+    "I10"
+   ],
+   "resume": "Chaque nuit, un vacarme montait d'un corps de ferme tout proche du Camp, et la guilde a envoyé quatre des siens y mettre fin. À peine en route, la nuit est tombée d'un coup, bien avant l'heure. Dans la ferme, six squelettes se sont relevés pour les accueillir ; ils ont été détruits. Les aventuriers y ont croisé deux âmes qui ne trouvent pas le repos : l'esprit de Lucie, l'ancienne maîtresse des lieux, et le spectre d'Edgard, dont ils ont appris la trahison. Lucie veille sur l'équipement d'un paladin d'exception, protégé par une ultime protection divine. Au fond de la ferme rôde une abomination ; le groupe a longuement hésité, puis a renoncé à un combat qui aurait pu lui coûter la vie. Ils sont revenus avec Rufus, un chien de ferme à la patte cassée, qui les a suivis jusqu'au Camp. La ferme n'est pas nettoyée.",
+   "decouvertes": [
+    "La trahison d'Edgard",
+    "L'équipement d'un paladin, gardé par l'esprit de Lucie et par une protection divine",
+    "Une abomination tapie dans la ferme",
+    "Rufus, chien de ferme à la patte cassée, recueilli au Camp"
+   ],
+   "butin": [
+    "Rien : l'équipement du paladin est resté sur place"
+   ],
+   "or": 0,
+   "creatures": [
+    {
+     "nom": "Squelettes",
+     "en": "Skeleton",
+     "nb": 6,
+     "issue": "Détruits"
+    },
+    {
+     "nom": "Edgard, spectre",
+     "en": "Specter",
+     "nb": 1,
+     "issue": "Toujours sur place"
+    },
+    {
+     "nom": "Abomination",
+     "en": "Inconnue",
+     "nb": 1,
+     "issue": "Évitée"
     }
    ]
   }

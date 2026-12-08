@@ -1,13 +1,14 @@
 {
  "maj": {
-  "session": 1,
-  "date": "2026-11-26"
+  "session": 2,
+  "date": "2026-12-08"
  },
  "camp": "J10",
  "connues": {
   "J10": "plaine",
   "K9": "plaine",
-  "L9": "collines"
+  "L9": "collines",
+  "I10": "plaine"
  },
  "revelees": {
   "0": [
@@ -16,6 +17,9 @@
   "1": [
    "K9",
    "L9"
+  ],
+  "2": [
+   "I10"
   ]
  },
  "lieux": [
@@ -27,6 +31,15 @@
    "icone": "mine",
    "description": "Une mine d'argent d'Elmaren creusée dans les collines, étayée de vieux bois, aux galeries en partie noyées. Une bande de kobolds en avait fait son repaire, et une araignée géante nichait dans les hauteurs. Nettoyée par la guilde.",
    "decouvert": 1
+  },
+  {
+   "case": "I10",
+   "statut": "occupé",
+   "nom": "Ferme de Baudouin et Lucie",
+   "type": "Corps de ferme",
+   "icone": "habitation",
+   "description": "Un corps de ferme d'Elmaren, tout près du Camp, d'où montait chaque nuit un vacarme. Six squelettes y ont été détruits, mais le spectre d'Edgard, qui a trahi les maîtres des lieux, et une abomination y rôdent encore. L'esprit de Lucie veille sur l'équipement d'un paladin d'exception, scellé par une ultime protection divine.",
+   "decouvert": 2
   }
  ],
  "rumeurs": [
